@@ -2,7 +2,7 @@
 
 ## Introduction
 
-* (How it works)[https://github.com/mentum/lambdaws/wiki/How-it-works]
+* [How it works](https://github.com/mentum/lambdaws/wiki/How-it-works)
 * Lambdaws configuration
 * Function configuration
 * Quickstart (samples)
